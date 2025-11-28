@@ -1,0 +1,30 @@
+Compare the following two functional dyspepsia guidelines, <guideline1> and <guideline2>, and write a structured comparison.
+
+<guideline1>
+{guideline1}
+</guideline1>
+
+<guideline2>
+{guideline2}
+</guideline2>
+
+Produce a structured Markdown comparison describing similarities and differences between the two guidelines.
+
+# Instructions
+1. Begin with an "# Overview" section stating the organization/year and generic information.
+2. After the overview, describe "# Differences" between the two guidelines and organize into major thematic categories.
+3. For each category, use the following consistent sub-structure:
+```
+## [Category Name]
+[organization/year of guideline 1]: [summary of relevant content]
+[organization/year of guideline 2]: [summary of relevant content]
+Key Differences:
+- [concise comparison noting alignments, conflicts, or missing data]
+```
+4. Add the last section named "# Summary" at the end.
+5. Keep the tone neutral, clinical, and factual.
+6. If one guideline does not address a topic, explicitly write "Not specified."
+7. Avoid tables, bullet clutter, subjective interpretation, or arbitrary suggestions at the end of the output. ONLY output clean Markdown headings and concise prose.
+
+# Goal
+Produce a clear, standardized, text-based comparative analysis suitable for later synthesis into a multi-country reconciliation.

@@ -1,0 +1,3 @@
+openai
+tqdm
+pdf2markdown4llm
